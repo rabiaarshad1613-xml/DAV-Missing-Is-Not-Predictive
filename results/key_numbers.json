@@ -1,0 +1,31 @@
+{
+  "n_encounters_clean": 99340,
+  "n_patients_clean": 69987,
+  "prevalence": 0.1138916851218039,
+  "split": [
+    {
+      "split": "train",
+      "encounters": 63462,
+      "patients": 44791,
+      "prevalence": 0.11354826510352652
+    },
+    {
+      "split": "validation",
+      "encounters": 16105,
+      "patients": 11198,
+      "prevalence": 0.11574045327538032
+    },
+    {
+      "split": "test",
+      "encounters": 19773,
+      "patients": 13998,
+      "prevalence": 0.11348808981945077
+    }
+  ],
+  "random_split_share_test_seen_patients": 0.41614656734447353,
+  "threshold_HGB_full": 0.173315966855797,
+  "threshold_LR_full": 0.13873773118905158,
+  "cost_ratio_FN_FP": 5.0,
+  "n_boot": 1000,
+  "seed": 42
+}

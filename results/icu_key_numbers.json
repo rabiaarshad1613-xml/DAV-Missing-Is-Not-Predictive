@@ -1,0 +1,13 @@
+{
+  "n_dev": 8000,
+  "n_test": 4000,
+  "prevalence_test": 0.14625,
+  "thresholds": {
+    "SAPS-I score": 19.0,
+    "Logistic (Full)": 0.0963243702241289,
+    "HGB (Full)": 0.0703743275686647
+  },
+  "cost_ratio": 5.0,
+  "n_boot": 1000,
+  "seed": 42
+}

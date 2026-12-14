@@ -1,0 +1,149 @@
+,coef
+cat__discharge_Discharged/transferred to a long term care hospital.,-0.884841903057796
+cat__discharge_Discharged to home,-0.533576840791256
+cat__age_[10-20),-0.4840618114093268
+cat__metformin_Up,-0.44683206777207646
+cat__specialty_ObstetricsandGynecology,-0.4429368243463519
+cat__age_[0-10),-0.40956201868519526
+cat__discharge_Discharged/transferred to home with home health service,-0.38639471353401333
+cat__discharge_Discharged/transferred to ICF,-0.3703859691559752
+cat__specialty_Surgery-Cardiovascular/Thoracic,-0.36853002279420094
+cat__diag_3_grp_Missing,-0.36087429011363825
+cat__specialty_Orthopedics-Reconstructive,-0.355935722860704
+cat__discharge_Missing,-0.28159024102470176
+ind__payer_recorded,-0.22721695813359546
+cat__diabetesMed_No,-0.22300572839334507
+cat__race_Missing,-0.21326281443309678
+cat__max_glu_serum_None,-0.20976945813365616
+cat__admission_source_Transfer from a Skilled Nursing Facility (SNF),-0.18915426490863976
+cat__payer_WC,-0.1856796214116273
+ind__specialty_recorded,-0.1836387276229627
+cat__admission_source_Missing,-0.17920393751654376
+cat__diag_1_grp_Respiratory,-0.17414251294949049
+cat__diag_2_grp_Respiratory,-0.16945347592302967
+cat__admission_type_Missing,-0.16936643371338844
+cat__diag_1_grp_Musculoskeletal,-0.1639172964336761
+cat__specialty_Cardiology,-0.16118306782636083
+ind__a1c_tested,-0.16004170573642792
+cat__gender_Female,-0.1568859510153196
+cat__change_Ch,-0.14653254017120793
+cat__payer_OT,-0.14389835393865902
+cat__payer_PO,-0.14180799752820833
+cat__change_No,-0.14170343296483426
+cat__diag_2_grp_Musculoskeletal,-0.1320604632180207
+cat__specialty_Orthopedics,-0.1318312738852011
+cat__gender_Male,-0.1313500221207023
+cat__A1Cresult_None,-0.12819426739960563
+cat__admission_type_infrequent_sklearn,-0.12231790001624918
+ind__adm_type_recorded,-0.11886953942265366
+cat__diag_2_grp_Injury,-0.11838678646677203
+cat__diag_2_grp_Other,-0.1142229017408448
+cat__diag_2_grp_Circulatory,-0.11329830991337701
+cat__race_Other,-0.11123787874031543
+cat__diag_2_grp_Genitourinary,-0.11098020303159445
+cat__insulin_Up,-0.1101627665513434
+ind__adm_source_recorded,-0.1090320356194949
+cat__specialty_Missing,-0.1045972455130599
+cat__insulin_No,-0.10359125000566517
+cat__metformin_Steady,-0.09736628699531036
+cat__payer_CP,-0.09712166654371127
+cat__discharge_Left AMA,-0.09655035340017129
+cat__A1Cresult_>8,-0.09398738398084219
+cat__diag_1_grp_Digestive,-0.09020609022897938
+cat__admission_source_Transfer from a hospital,-0.08926742389770845
+cat__specialty_Urology,-0.08709283428341673
+cat__payer_DM,-0.08669672502852188
+cat__discharge_Discharged/transferred to SNF,-0.08417437337018091
+cat__diag_3_grp_Other,-0.08338901579347384
+ind__glucose_tested,-0.0784665150023916
+cat__diag_1_grp_Injury,-0.07718358427224818
+ind__race_recorded,-0.0749731587029484
+cat__payer_CH,-0.06719202562993508
+cat__diabetesMed_Yes,-0.06523024474268763
+cat__payer_CM,-0.06479190637538329
+cat__A1Cresult_Norm,-0.06399710553325708
+cat__admission_source_Clinic Referral,-0.06283354798679325
+cat__payer_Missing,-0.06101901500242787
+cat__diag_1_grp_Genitourinary,-0.059358567344873325
+cat__insulin_Steady,-0.05658980254420297
+cat__age_[50-60),-0.0562742839936717
+cat__max_glu_serum_Norm,-0.056143733030961006
+cat__payer_HM,-0.05408008176793538
+cat__max_glu_serum_>200,-0.04842475628970473
+num__n_meds_active,-0.044954178388008456
+cat__diag_3_grp_Circulatory,-0.04390521682020089
+cat__diag_3_grp_Musculoskeletal,-0.036449850543531746
+cat__admission_type_Elective,-0.03418724956568955
+cat__discharge_Discharged/transferred to home under care of Home IV provider,-0.030761155353592435
+cat__race_Caucasian,-0.025270899906781438
+cat__insulin_Down,-0.01789215403481879
+cat__diag_2_grp_Digestive,-0.017505652157441254
+cat__diag_3_grp_Injury,-0.016246636558833447
+cat__race_Asian,-0.014719673589648315
+cat__metformin_No,-0.01368541361906586
+cat__diag_3_grp_Digestive,-0.010179398304074461
+cat__diag_1_grp_Neoplasms,-0.00918981005516958
+num__num_lab_procedures,-0.008656366165656248
+num__number_outpatient,-0.008586403822378694
+cat__race_AfricanAmerican,-0.007745148420828663
+ind__discharge_recorded,-0.006645732111414626
+num__num_procedures,-0.0053570512849098395
+num__time_in_hospital,-0.003598759208979121
+cat__A1Cresult_>7,-0.0020572162223340745
+cat__payer_BC,0.00022692360121352967
+cat__specialty_Emergency/Trauma,0.0019101928754196328
+cat__admission_type_Emergency,0.016062974686318947
+cat__payer_MC,0.016760020983014802
+cat__admission_source_Emergency Room,0.01746666375304514
+cat__admission_type_Urgent,0.021572635472981928
+cat__age_[40-50),0.02581639207839831
+cat__max_glu_serum_>300,0.026101974318274632
+cat__payer_MP,0.031634135802192015
+cat__diag_1_grp_Other,0.03233929751359018
+cat__admission_source_HMO Referral,0.032407679182434236
+cat__discharge_Discharged/transferred to another short term hospital,0.03687201232236032
+cat__diag_3_grp_Respiratory,0.03791068138928743
+cat__payer_SP,0.03882648806905083
+cat__age_[90-100),0.041048459081202804
+num__number_emergency,0.042650342361005955
+cat__age_[30-40),0.04463273540768584
+cat__diag_1_grp_infrequent_sklearn,0.045902001600930185
+cat__admission_source_Transfer from another health care facility,0.04969265292104887
+cat__payer_UN,0.050276710101597635
+cat__specialty_Surgery-General,0.0508361933858204
+cat__diag_3_grp_Diabetes,0.05102322284590785
+num__n_meds_changed,0.05138869360705403
+cat__diag_1_grp_Circulatory,0.053591968750456416
+num__num_medications,0.05734595385290104
+cat__admission_source_Physician Referral,0.06169595343088926
+cat__specialty_InternalMedicine,0.06257965176523408
+cat__admission_source_infrequent_sklearn,0.07096025188623974
+cat__diag_3_grp_Genitourinary,0.07439139029449485
+cat__race_Hispanic,0.084000441954642
+num__number_diagnoses,0.08602902446024228
+cat__payer_MD,0.08948843837049063
+cat__specialty_Gastroenterology,0.0901061456230652
+cat__age_[60-70),0.09040526784053471
+cat__specialty_Other,0.09405936767310462
+cat__diag_2_grp_Diabetes,0.0972760544658771
+cat__diag_3_grp_Neoplasms,0.09948314046802745
+cat__specialty_Radiologist,0.11326259553999965
+cat__payer_infrequent_sklearn,0.1153907620807435
+cat__age_[20-30),0.122042535488711
+cat__specialty_Family/GeneralPractice,0.1442851531417974
+cat__diag_1_grp_Diabetes,0.15392862028342782
+cat__age_[70-80),0.16516064651672374
+cat__age_[80-90),0.17255610453889528
+cat__specialty_Pulmonology,0.1737571603972736
+cat__diag_2_grp_Missing,0.1775085404833401
+ind__weight_recorded,0.2114115090043865
+cat__diag_2_grp_Neoplasms,0.2128872243658157
+cat__metformin_Down,0.2696477952504152
+cat__payer_OG,0.27144794108208103
+cat__specialty_Psychiatry,0.3106030453568587
+num__number_inpatient,0.3213854100152617
+cat__specialty_Nephrology,0.32247151261469986
+cat__discharge_Discharged/transferred to another type of inpatient care institution,0.3673340529744864
+cat__discharge_infrequent_sklearn,0.45162702993828696
+cat__discharge_Discharged/transferred/referred to a psychiatric hospital of psychiatric distinct part unit of a hospital,0.6924951507789442
+cat__discharge_Discharged/transferred to another rehab fac including rehab units of a hospital .,0.8317113305375771

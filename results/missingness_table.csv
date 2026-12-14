@@ -1,0 +1,13 @@
+column,type,rate
+diag_1,explicit '?',0.0002063557573256294
+diag_2,explicit '?',0.0035178743391702533
+diag_3,explicit '?',0.013983059174970029
+race,explicit '?',0.022335554114340742
+discharge_disposition_id,hidden ID code,0.04598785448971169
+admission_source_id,hidden ID code,0.06944362557239156
+admission_type_id,hidden ID code,0.1021559263408211
+payer_code,explicit '?',0.395574160328597
+medical_specialty,explicit '?',0.49082208203132677
+A1Cresult,test not done ('None'),0.8327732248491637
+max_glu_serum,test not done ('None'),0.9474677200636755
+weight,explicit '?',0.9685847925633315

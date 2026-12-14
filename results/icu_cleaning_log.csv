@@ -1,0 +1,4 @@
+step,stays,deaths,removed
+0. All records (sets A+B+C),12000,1707,
+1. Drop duplicate RecordID,12000,1707,0.0
+2. Drop records without a valid outcome,12000,1707,0.0

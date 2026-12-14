@@ -1,0 +1,14 @@
+# virtual environments
+.venv/
+.venv-*/
+# raw data (download from the sources in README)
+data/
+# large intermediate files
+*.pkl
+# Python / editor clutter
+__pycache__/
+*.pyc
+.vscode/
+.ipynb_checkpoints/
+# Visual Studio
+.vs/

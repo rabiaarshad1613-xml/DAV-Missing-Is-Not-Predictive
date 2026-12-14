@@ -1,0 +1,5 @@
+step,encounters,patients,readmit_lt30,removed
+0. Raw UCI file,101766,71518,11357,
+1. Drop expired/hospice discharges (target undefined),99343,69990,11314,2423.0
+2. Drop gender = Unknown/Invalid,99340,69987,11314,3.0
+3. Drop duplicate encounter_id,99340,69987,11314,0.0

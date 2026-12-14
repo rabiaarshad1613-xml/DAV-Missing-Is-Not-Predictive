@@ -1,0 +1,26 @@
+,value
+stays,12000.0
+deaths,1707.0
+prevalence,0.14225
+duplicate_RecordID,0.0
+SAPS-I_sentinel,518.0
+SOFA_sentinel,403.0
+time_series_rows,5211694.0
+sentinel_values_total,243.0
+implausible_values_total,5725.0
+MechVent_values_0,0.0
+MechVent_values_1,91644.0
+set_a_stays,4000.0
+set_a_prevalence,0.1385
+set_b_stays,4000.0
+set_b_prevalence,0.142
+set_c_stays,4000.0
+set_c_prevalence,0.14625
+unit_1_Coronary care_stays,1769.0
+unit_1_Coronary care_prevalence,0.12662521198417184
+unit_2_Cardiac surgery_stays,2530.0
+unit_2_Cardiac surgery_prevalence,0.04861660079051383
+unit_3_Medical_stays,4293.0
+unit_3_Medical_prevalence,0.1984626135569532
+unit_4_Surgical_stays,3408.0
+unit_4_Surgical_prevalence,0.14906103286384975

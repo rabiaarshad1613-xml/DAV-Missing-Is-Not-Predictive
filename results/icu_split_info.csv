@@ -1,0 +1,4 @@
+split,stays,prevalence
+train,6400,0.1403125
+validation,1600,0.14
+test (set C),4000,0.14625
