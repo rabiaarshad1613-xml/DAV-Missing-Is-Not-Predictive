@@ -21,7 +21,7 @@ Citations:
 - I. Silva et al., "Predicting in-hospital mortality of ICU patients: The PhysioNet/Computing in Cardiology Challenge 2012," *Computing in Cardiology*, vol. 39, pp. 245–248, 2012.
 - A. L. Goldberger et al., "PhysioBank, PhysioToolkit, and PhysioNet," *Circulation*, 101(23):e215–e220, 2000.
 
-Checksums, download dates and the full collection forensics are in [`DATA_PROVENANCE.md`](DATA_PROVENANCE.md).
+Download steps, SHA-256 checksums and a side-by-side collection summary of both datasets are in [`DATA.md`](DATA.md). The full diabetes forensics are in [`DATA_PROVENANCE.md`](DATA_PROVENANCE.md).
 
 ## 2. Folder layout
 
@@ -65,9 +65,9 @@ pip install -r requirements.txt
 python src/run_all.py
 ```
 
-`run_all.py` always runs steps 1–3 (diabetes). It runs steps 4–6 (ICU replication and protocol comparison) only if `data/physionet2012/` exists.
+`run_all.py` always runs steps 1–3 (diabetes). Step 7 (Round-2 diabetes experiments) also always runs. Steps 4–6, 8 and 9 (ICU replication, protocol comparison and timing) run only if `data/physionet2012/` exists.
 
-- **Runtime:** about 10–20 minutes on a laptop with the default 1,000 bootstrap resamples.
+- **Runtime:** about 15–20 minutes for all nine steps on a 4-core laptop with the default 1,000 bootstrap resamples. Seconds per step are saved to `results/runtime.csv`.
 - **Quick test run** with 100 resamples:
   - PowerShell: `$env:N_BOOT=100; python src/run_all.py`
   - bash: `N_BOOT=100 python src/run_all.py`
@@ -84,6 +84,9 @@ python src/run_all.py
 | `src/04_icu_prepare.py` | ICU | Fig. 7 (ICU audit); icu_audit_summary, icu_missingness, icu_measured_by_unit, icu_cleaning_log, icu_clean.pkl |
 | `src/05_icu_model.py` | ICU | Fig. 8 (ICU results); ablation, SAPS-I baseline, stability, cost sensitivity, subgroup audit, leave-one-ICU-type-out transport check |
 | `src/06_protocol_comparison.py` | Both | Fig. 9 (protocol ladder, Fig. 5 in the paper); protocol_ladder, protocol_paired_cost, protocol_notes |
+| `src/07_round2_diabetes.py` | Diabetes | r2_ablation_*, r2_split_stability_decisions, r2_subgroup_holm, r2_subgroup_calibration, r2_hba1c_thresholds |
+| `src/08_round2_icu.py` | ICU | r2_icu_* (paired ablation, recalibration, Holm, subgroup calibration, threshold transport) |
+| `src/09_round2_protocol_timing.py` | Both | r2_protocol_*, r2_race_ablation_recall, r2_latency |
 | `src/evaluation.py`, `src/common.py` | — | Shared settings (paths, seed, cost ratio), metrics, cluster bootstrap, threshold search |
 
 ## 5. Key design decisions

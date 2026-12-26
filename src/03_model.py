@@ -362,7 +362,8 @@ for k, lab, col in [("Rule", "Rule", C["grey"]),
     ap = average_precision_score(yte, scores[k])
     ax.plot(rc, pr, color=col, lw=1.3, label=f"{lab} (AP {ap:.3f})")
 ax.axhline(yte.mean(), color="#555", ls="--", lw=0.8)
-ax.text(0.98, yte.mean() + 0.01, f"prevalence {yte.mean():.3f}", ha="right", fontsize=5.5)
+ax.text(0.98, yte.mean() - 0.02, f"prevalence {yte.mean():.3f}", ha="right", va="top",
+        fontsize=5.5)
 ax.set_xlim(0, 1); ax.set_ylim(0, 1)
 ax.set_xlabel("Recall"); ax.set_ylabel("Precision")
 ax.legend(frameon=False, loc="upper right", fontsize=6, handlelength=1.2)

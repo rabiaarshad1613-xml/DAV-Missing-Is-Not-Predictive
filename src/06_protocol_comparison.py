@@ -237,7 +237,7 @@ if __name__ == "__main__":
         yy = np.arange(len(sub))[::-1]
         ax = axes[k, 0]
         ref = float(pc.loc[name, "cost_flag_nobody"].split(" ")[0])
-        xmax = max(max(r[2] for r in sub["cost_per_1000"]), ref) * 1.32
+        xmax = max(max(r[2] for r in sub["cost_per_1000"]), ref) * 1.45
         for yi, (_, r) in zip(yy, sub.iterrows()):
             t = r["cost_per_1000"]
             col = C["blue"] if "ours" in r["step"] else C["grey"]

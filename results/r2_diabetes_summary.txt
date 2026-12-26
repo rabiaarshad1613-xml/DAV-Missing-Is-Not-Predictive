@@ -1,0 +1,110 @@
+=== A. Ablation, paired patient bootstrap (R2-M2, R1-m2) ===
+model features  threshold  AUPRC  cost_per_1000  recall  flag_rate
+   LR        C     0.1455 0.2235       507.7125  0.3561     0.1827
+   LR    C+Ind     0.1502 0.2253       502.4528  0.3467     0.1711
+   LR     Full     0.1387 0.2246       505.1333  0.3997     0.2099
+   LR   NoRace     0.1474 0.2251       500.8345  0.3605     0.1789
+  HGB        C     0.1648 0.2394       491.3771  0.3543     0.1652
+  HGB    C+Ind     0.1727 0.2393       490.7197  0.3329     0.1500
+  HGB     Full     0.1733 0.2400       491.2254  0.3253     0.1453
+  HGB   NoRace     0.1708 0.2409       488.2921  0.3351     0.1490
+model      contrast                delta_AUPRC delta_cost_per_1000
+   LR      Full - C +0.0011 [-0.0009, +0.0029]   -2.6 [-8.7, +3.2]
+   LR     C+Ind - C +0.0018 [+0.0001, +0.0034]  -5.3 [-10.6, -0.2]
+   LR NoRace - Full +0.0005 [-0.0001, +0.0011]   -4.3 [-9.1, +1.5]
+  HGB      Full - C +0.0006 [-0.0048, +0.0067]   -0.2 [-7.8, +8.1]
+  HGB     C+Ind - C -0.0001 [-0.0050, +0.0055]   -0.7 [-8.3, +7.1]
+  HGB NoRace - Full +0.0009 [-0.0024, +0.0045]   -2.9 [-8.6, +2.8]
+
+=== B. Five further grouped splits at 5:1 (R2-M1) ===
+ split_seed model  threshold  AUPRC  cost_per_1000  saving_per_1000  saving_pct  recall_tested  recall_untested  recall_gap
+        100    LR      0.155  0.206        498.837           54.303       9.817          0.205            0.339      -0.134
+        100   HGB      0.143  0.233        489.584           63.555      11.490          0.299            0.443      -0.144
+        101    LR      0.162  0.220        500.479           63.594      11.274          0.204            0.327      -0.123
+        101   HGB      0.160  0.234        489.788           74.285      13.169          0.290            0.388      -0.098
+        102    LR      0.153  0.210        499.545           57.303      10.291          0.206            0.353      -0.147
+        102   HGB      0.158  0.235        484.675           72.173      12.961          0.279            0.390      -0.111
+        103    LR      0.176  0.209        515.544           50.785       8.967          0.178            0.261      -0.083
+        103   HGB      0.187  0.228        500.759           65.570      11.578          0.198            0.294      -0.096
+        104    LR      0.164  0.212        508.950           62.550      10.945          0.237            0.310      -0.073
+        104   HGB      0.171  0.231        503.350           68.150      11.925          0.254            0.336      -0.082
+model                    HGB      LR
+AUPRC           mean   0.232   0.211
+                std    0.003   0.005
+                min    0.228   0.206
+                max    0.235   0.220
+saving_per_1000 mean  68.747  57.707
+                std    4.467   5.426
+                min   63.555  50.785
+                max   74.285  63.594
+saving_pct      mean  12.225  10.259
+                std    0.788   0.917
+                min   11.490   8.967
+                max   13.169  11.274
+recall_gap      mean  -0.106  -0.112
+                std    0.024   0.032
+                min   -0.144  -0.147
+                max   -0.082  -0.073
+
+=== C. Subgroup contrasts, Holm-adjusted (R1-M1) ===
+30 contrasts in one Holm family (group minus rest of its facet)
+      facet   group_vs_rest metric     n  positives  difference     lo     hi   p_raw  p_holm  significant_after_holm
+       Race       Caucasian recall 14813       1736       0.006 -0.055  0.063    0.85       1                   False
+       Race       Caucasian    FPR 14813       1736       0.004 -0.010  0.018    0.54       1                   False
+       Race AfricanAmerican recall  3697        399      -0.002 -0.066  0.065    0.94       1                   False
+       Race AfricanAmerican    FPR  3697        399       0.007 -0.009  0.023     0.4       1                   False
+       Race         Missing recall   447         32      -0.172 -0.298 -0.036    0.01    0.23                   False
+       Race         Missing    FPR   447         32      -0.059 -0.086 -0.029   6e-05  0.0016                    True
+       Race        Hispanic recall   398         36       0.093 -0.081  0.255    0.28       1                   False
+       Race        Hispanic    FPR   398         36       0.002 -0.038  0.043    0.92       1                   False
+       Race           Other recall   302         31       0.063 -0.191  0.280    0.61       1                   False
+       Race           Other    FPR   302         31      -0.042 -0.076 -0.006    0.02    0.45                   False
+       Race           Asian recall   116         10      -0.126 -0.335  0.120     0.3       1                   False
+       Race           Asian    FPR   116         10       0.010 -0.052  0.075    0.77       1                   False
+        Age             70+ recall  8752       1023      -0.019 -0.068  0.030    0.43       1                   False
+        Age             70+    FPR  8752       1023       0.038  0.026  0.050 1.2e-09 3.4e-08                    True
+        Age           50-69 recall  7823        881      -0.007 -0.060  0.046    0.81       1                   False
+        Age           50-69    FPR  7823        881      -0.033 -0.045 -0.021 3.6e-08   1e-06                    True
+        Age             <50 recall  3198        340       0.050 -0.049  0.148    0.31       1                   False
+        Age             <50    FPR  3198        340      -0.011 -0.028  0.007    0.24       1                   False
+        Sex          Female recall 10726       1228       0.028 -0.021  0.078    0.27       1                   False
+        Sex          Female    FPR 10726       1228       0.011 -0.002  0.023   0.092       1                   False
+      HbA1c          Tested recall  3354        322      -0.115 -0.168 -0.059 3.4e-05 0.00092                    True
+      HbA1c          Tested    FPR  3354        322      -0.051 -0.062 -0.039 8.9e-17 2.7e-15                    True
+Adm. source  Emergency room recall 11099       1335      -0.034 -0.084  0.014    0.17       1                   False
+Adm. source  Emergency room    FPR 11099       1335       0.004 -0.007  0.015    0.45       1                   False
+Adm. source        Referral recall  6040        642       0.027 -0.023  0.073    0.28       1                   False
+Adm. source        Referral    FPR  6040        642      -0.016 -0.028 -0.005  0.0047    0.11                   False
+Adm. source    Not recorded recall  1412        158       0.099 -0.020  0.215    0.11       1                   False
+Adm. source    Not recorded    FPR  1412        158       0.047  0.019  0.073  0.0007   0.017                    True
+Adm. source           Other recall  1222        109      -0.082 -0.164  0.005   0.064       1                   False
+Adm. source           Other    FPR  1222        109      -0.012 -0.032  0.008    0.26       1                   False
+
+=== D1. Calibration by subgroup (R1-M1) ===
+      facet           group     n  positives  observed  predicted  Brier   ECE  cal_intercept  cal_slope  recall_observed  recall_if_calibrated
+       Race       Caucasian 14813       1736     0.117      0.114  0.098 0.006          0.087      1.026            0.327                 0.321
+       Race AfricanAmerican  3697        399     0.108      0.112  0.093 0.011         -0.157      0.939            0.323                 0.323
+       Race         Missing   447         32     0.072      0.092  0.066 0.032         -0.456      0.921            0.156                 0.189
+       Race        Hispanic   398         36     0.090      0.108  0.075 0.034          0.684      1.481            0.417                 0.343
+       Race           Other   302         31     0.103      0.101  0.085 0.027          0.488      1.233            0.387                 0.282
+       Race           Asian   116         10     0.086      0.101  0.077 0.063         -0.134      1.020            0.200                 0.281
+        Age             70+  8752       1023     0.117      0.122  0.099 0.009         -0.145      0.948            0.315                 0.318
+        Age           50-69  7823        881     0.113      0.105  0.094 0.011          0.219      1.070            0.321                 0.302
+        Age             <50  3198        340     0.106      0.104  0.087 0.012          0.210      1.094            0.368                 0.361
+        Sex          Female 10726       1228     0.114      0.114  0.095 0.005          0.146      1.077            0.338                 0.326
+        Sex            Male  9047       1016     0.112      0.110  0.095 0.007         -0.045      0.963            0.310                 0.310
+      HbA1c      Not tested 16419       1922     0.117      0.115  0.098 0.007          0.065      1.021            0.342                 0.335
+      HbA1c          Tested  3354        322     0.096      0.101  0.083 0.010         -0.032      1.013            0.227                 0.228
+Adm. source  Emergency room 11099       1335     0.120      0.115  0.101 0.008          0.104      1.028            0.312                 0.311
+Adm. source        Referral  6040        642     0.106      0.106  0.089 0.012          0.057      1.029            0.344                 0.322
+Adm. source    Not recorded  1412        158     0.112      0.120  0.092 0.017         -0.038      1.024            0.418                 0.400
+Adm. source           Other  1222        109     0.089      0.106  0.079 0.023         -0.404      0.898            0.248                 0.269
+
+=== D2. HbA1c gap: base rate or miscalibration? (R1-M1) ===
+tested: tuned threshold 0.160, Platt intercept 0.265, slope 1.149
+not tested: tuned threshold 0.174, Platt intercept -0.108, slope 0.927
+                                    policy  recall_tested  recall_untested                     gap  cost_per_1000 delta_cost_vs_shared
+                    Shared threshold 0.173          0.227            0.342 -0.115 [-0.168, -0.059]          491.2    +0.0 [+0.0, +0.0]
+    Threshold tuned per group (validation)          0.261            0.339 -0.078 [-0.134, -0.019]          493.0    +1.8 [-0.3, +4.0]
+Platt per group (validation) + Bayes 0.167          0.245            0.376 -0.130 [-0.185, -0.073]          489.4    -1.8 [-6.1, +2.6]
+Recall gap observed -0.115; gap implied by the model's own probabilities -0.107

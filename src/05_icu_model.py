@@ -79,6 +79,13 @@ def cols(fs):
 dev = np.where(meta["set"].isin(["a", "b"]))[0]
 te = np.where(meta["set"] == "c")[0]
 tr, va = train_test_split(dev, test_size=0.2, stratify=y[dev], random_state=SEED)
+# every stay ID is unique, and no stay is shared by sets A, B, C or by the splits
+set_ids = {s: set(rid[(meta["set"] == s).to_numpy()]) for s in "abc"}
+assert len(set(rid)) == len(rid)
+assert not (set_ids["a"] & set_ids["b"]) and not (set_ids["a"] & set_ids["c"])
+assert not (set_ids["b"] & set_ids["c"])
+assert not (set(rid[tr]) & set(rid[va]))
+assert not (set(rid[tr]) & set(rid[te])) and not (set(rid[va]) & set(rid[te]))
 split = pd.DataFrame({"split": ["train", "validation", "test (set C)"],
                       "stays": [len(tr), len(va), len(te)],
                       "prevalence": [y[tr].mean(), y[va].mean(), y[te].mean()]})

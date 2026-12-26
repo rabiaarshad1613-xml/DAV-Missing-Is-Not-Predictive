@@ -1,0 +1,4 @@
+policy,recall_not_measured,recall_measured,gap,cost_per_1000,delta_cost_vs_shared
+Shared threshold 0.070,0.7245508982035929,0.8564593301435407,"-0.132 [-0.209, -0.058]",322.2,"+0.0 [+0.0, +0.0]"
+Threshold tuned per group (validation),0.7245508982035929,0.8253588516746412,"-0.101 [-0.180, -0.025]",321.2,"-1.0 [-10.5, +8.5]"
+Platt per group (validation) + Bayes 0.167,0.6407185628742516,0.8253588516746412,"-0.185 [-0.263, -0.102]",326.5,"+4.2 [-9.0, +18.2]"

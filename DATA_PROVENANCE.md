@@ -15,8 +15,8 @@ Maintainers: Rabia Arshad, Sadia Amin, Farhan
 | Licence | CC BY 4.0 (attribution required; we cite both entries above) |
 | Files used | `diabetic_data.csv` (18.3 MB), `IDS_mapping.csv` (2.5 KB) |
 | Downloaded | 6 December 2026 |
-| SHA-256 `diabetic_data.csv` | `<fill in: see command below>` |
-| SHA-256 `IDS_mapping.csv` | `<fill in>` |
+| SHA-256 `diabetic_data.csv` | `0689e7ec031237dc63031b938805c48377748761a3b26acab621567afa24df97` |
+| SHA-256 `IDS_mapping.csv` | `f1bb82b471cb34649352597572c9b1fb00bd27f77b9f5a22a03dc3eb1039749e` |
 
 To record the checksums so others can confirm they have the same files, run in PowerShell from the project folder:
 
